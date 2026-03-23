@@ -6,7 +6,7 @@ const ModalVideo = ({ videoUrl }) => {
 
   return (
     <>
-      <Button variant="info" onClick={() => setShow(true)}>Assistir Vídeo</Button>
+      <Button variant="danger" onClick={() => setShow(true)}>Assistir Vídeo</Button>
       <Modal show={show} onHide={() => setShow(false)} centered>
         <Modal.Header closeButton>
           <Modal.Title>Energia Limpa</Modal.Title>

@@ -10,7 +10,7 @@ const Home = () => (
         <p>
           Explore como as fontes de energia renováveis estão moldando o futuro sustentável do nosso planeta.
         </p>
-        <Link to="/energy-types" className="btn btn-primary mt-3">Saiba Mais</Link>
+        <Link to="/energy-types" className="btn mt-3" style={{ backgroundColor: '#dc2626', color: '#fff' }}>Saiba Mais</Link>
       </div>
     </section>
     <section className="carousel-section py-5">

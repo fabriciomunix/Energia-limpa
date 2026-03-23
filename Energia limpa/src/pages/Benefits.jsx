@@ -22,27 +22,27 @@ const Benefits = () => (
           <p>As fontes de energia limpa oferecem uma série de benefícios que vão desde a preservação ambiental até vantagens econômicas de longo prazo.</p>
           <ul className="list-unstyled">
             <li className="d-flex align-items-center mb-3">
-              <FaSun size={30} className="text-success me-3" />
+              <FaSun size={30} className="me-3" style={{ color: '#dc2626' }} />
               <span>Redução da emissão de gases de efeito estufa</span>
             </li>
             <li className="d-flex align-items-center mb-3">
-              <FaWind size={30} className="text-success me-3" />
+              <FaWind size={30} className="me-3" style={{ color: '#dc2626' }} />
               <span>Diminuição da poluição do ar e da água</span>
             </li>
             <li className="d-flex align-items-center mb-3">
-              <FaDollarSign size={30} className="text-success me-3" />
+              <FaDollarSign size={30} className="me-3" style={{ color: '#dc2626' }} />
               <span>Economia a longo prazo nos custos energéticos</span>
             </li>
             <li className="d-flex align-items-center mb-3">
-              <GiFactory size={30} className="text-success me-3" />
+              <GiFactory size={30} className="me-3" style={{ color: '#dc2626' }} />
               <span>Criação de empregos verdes e novas oportunidades de mercado</span>
             </li>
             <li className="d-flex align-items-center mb-3">
-              <GiHealthCapsule size={30} className="text-success me-3" />
+              <GiHealthCapsule size={30} className="me-3" style={{ color: '#dc2626' }} />
               <span>Melhoria na saúde pública devido à redução da poluição</span>
             </li>
             <li className="d-flex align-items-center mb-3">
-              <GiEarthAmerica size={30} className="text-success me-3" />
+              <GiEarthAmerica size={30} className="me-3" style={{ color: '#dc2626' }} />
               <span>Preservação dos recursos naturais e combate à mudança climática</span>
             </li>
           </ul>

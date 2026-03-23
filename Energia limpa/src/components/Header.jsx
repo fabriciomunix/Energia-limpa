@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 const logo = `/images/logo.png`;
 
 const Header = () => (
-  <header className="bg-success text-white p-3">
+  <header className="text-white p-3" style={{ backgroundColor: '#dc2626' }}>
     <nav className="container navbar navbar-expand-lg navbar-light">
       <Link to="/" className="navbar-brand d-flex align-items-center">
         <img 

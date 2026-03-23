@@ -79,7 +79,7 @@ const Contact = () => {
               onChange={handleChange}
             ></textarea>
           </div>
-          <button type="submit" className="btn btn-success">Enviar</button>
+          <button type="submit" className="btn" style={{ backgroundColor: '#dc2626', color: '#fff' }}>Enviar</button>
         </form>
       </section>
     </main>
