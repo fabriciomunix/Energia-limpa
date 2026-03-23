@@ -43,7 +43,7 @@ const EnergyTypes = () => {
               <div className="card-footer">
                 <a 
                   href="https://www.portalsolar.com.br/energia-sustentavel-tudo-o-que-voce-precisa-saber" 
-                  className="btn btn-primary w-100"
+                  className="btn w-100" style={{ backgroundColor: '#dc2626', color: '#fff' }}
                 >
                   Saiba Mais
                 </a>
